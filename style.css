@@ -66,6 +66,11 @@ body {
   margin-bottom: 30px;
 }
 
+p {
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+
 /* リンクカード */
 .links {
   display: flex;
@@ -90,7 +95,7 @@ body {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* ✅ 枠だけ共通化：中の画像サイズはそのまま維持 */
+/* アイコン部分 */
 .icon-box {
   width: 55px;
   height: 55px;
@@ -118,6 +123,7 @@ body {
 }
 
 .link-text p {
+  text-align: left;
   font-size: 0.82rem;
   color: #333;
   opacity: 0.9;
